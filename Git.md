@@ -1,4 +1,3 @@
-Welcome to the blog wiki!
 ## 忽略文件权限
 
 ```shell
